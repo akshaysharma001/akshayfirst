@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Writing rule: if this request involves writing prose for a human reader (essays, emails, posts, reports, fiction, pitches, docs narrative), read and apply the human-writing skill before drafting. Skip it for code, commit messages, PR bodies, config and structured data.'"
+          }
+        ]
+      }
+    ]
+  }
+}
